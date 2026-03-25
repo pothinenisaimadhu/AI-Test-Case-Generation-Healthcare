@@ -1,0 +1,4202 @@
+[
+  {
+    "Requirement": "System shall encrypt patient data using AES-256.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall store audit trails for every database change.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall follow IEC 62304 for software lifecycle traceability.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "IEC 62304"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall prevent duplicate patient IDs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall store consent forms according to HIPAA.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall provide API access with OAuth 2.0 security.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall generate FDA Part 11 compliant audit logs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall lock out users after 5 failed login attempts.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall export lab results in FHIR format.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall lock out users after 5 failed login attempts.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall ensure GDPR-compliant patient data deletion on request.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall meet ISO 13485 quality documentation standards.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall map SNOMED-CT terms in patient diagnosis.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall store audit trails for every database change.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall prevent duplicate patient IDs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall store audit trails for every database change.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall encrypt patient data using AES-256.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall validate ICD-10 codes during diagnosis entry.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall meet ISO 13485 quality documentation standards.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall ensure GDPR-compliant patient data deletion on request.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall maintain version history of medical records.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall provide API access with OAuth 2.0 security.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall store audit trails for every database change.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall transmit data using TLS 1.3 encryption.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall follow IEC 62304 for software lifecycle traceability.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall encrypt patient data using AES-256.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall prevent duplicate patient IDs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall store audit trails for every database change.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall store consent forms according to HIPAA.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall transmit data using TLS 1.3 encryption.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall generate FDA Part 11 compliant audit logs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall maintain version history of medical records.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall generate FDA Part 11 compliant audit logs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall store consent forms according to HIPAA.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall store consent forms according to HIPAA.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall prevent duplicate patient IDs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall meet ISO 13485 quality documentation standards.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "IEC 62304"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall maintain version history of medical records.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall provide API access with OAuth 2.0 security.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall follow IEC 62304 for software lifecycle traceability.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall log all access to electronic health records (EHR).",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall allow rollback of records within 24 hours of modification.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall maintain version history of medical records.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall maintain version history of medical records.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall transmit data using TLS 1.3 encryption.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall transmit data using TLS 1.3 encryption.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall export lab results in FHIR format.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall lock out users after 5 failed login attempts.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall ensure GDPR-compliant patient data deletion on request.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "IEC 62304"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall ensure GDPR-compliant patient data deletion on request.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "IEC 62304"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall follow IEC 62304 for software lifecycle traceability.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall meet ISO 13485 quality documentation standards.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "IEC 62304"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall map SNOMED-CT terms in patient diagnosis.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall store audit trails for every database change.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall follow IEC 62304 for software lifecycle traceability.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall map SNOMED-CT terms in patient diagnosis.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall map SNOMED-CT terms in patient diagnosis.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall map SNOMED-CT terms in patient diagnosis.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall encrypt patient data using AES-256.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall generate FDA Part 11 compliant audit logs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "IEC 62304"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall support HL7 data exchange with hospital systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall prevent duplicate patient IDs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall lock out users after 5 failed login attempts.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall provide API access with OAuth 2.0 security.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall store audit trails for every database change.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall prevent duplicate patient IDs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall allow rollback of records within 24 hours of modification.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall generate FDA Part 11 compliant audit logs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall maintain version history of medical records.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall allow rollback of records within 24 hours of modification.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall encrypt patient data using AES-256.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall provide API access with OAuth 2.0 security.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall validate ICD-10 codes during diagnosis entry.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall meet ISO 13485 quality documentation standards.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall validate ICD-10 codes during diagnosis entry.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall map SNOMED-CT terms in patient diagnosis.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall store audit trails for every database change.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall lock out users after 5 failed login attempts.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall transmit data using TLS 1.3 encryption.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall lock out users after 5 failed login attempts.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall store consent forms according to HIPAA.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall store audit trails for every database change.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall allow rollback of records within 24 hours of modification.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall provide API access with OAuth 2.0 security.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall generate FDA Part 11 compliant audit logs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall lock out users after 5 failed login attempts.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall support HL7 data exchange with hospital systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall provide API access with OAuth 2.0 security.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall store consent forms according to HIPAA.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall transmit data using TLS 1.3 encryption.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall generate FDA Part 11 compliant audit logs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall export lab results in FHIR format.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall store audit trails for every database change.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall store audit trails for every database change.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall store audit trails for every database change.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall log all access to electronic health records (EHR).",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall allow rollback of records within 24 hours of modification.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall lock out users after 5 failed login attempts.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall validate ICD-10 codes during diagnosis entry.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall export lab results in FHIR format.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall prevent duplicate patient IDs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall allow rollback of records within 24 hours of modification.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall log all access to electronic health records (EHR).",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall follow IEC 62304 for software lifecycle traceability.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall encrypt patient data using AES-256.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall maintain version history of medical records.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall map SNOMED-CT terms in patient diagnosis.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall prevent duplicate patient IDs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall map SNOMED-CT terms in patient diagnosis.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall map SNOMED-CT terms in patient diagnosis.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall follow IEC 62304 for software lifecycle traceability.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall transmit data using TLS 1.3 encryption.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall transmit data using TLS 1.3 encryption.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall generate FDA Part 11 compliant audit logs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall map SNOMED-CT terms in patient diagnosis.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall ensure GDPR-compliant patient data deletion on request.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall lock out users after 5 failed login attempts.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall store consent forms according to HIPAA.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "IEC 62304"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall transmit data using TLS 1.3 encryption.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall store consent forms according to HIPAA.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall meet ISO 13485 quality documentation standards.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "IEC 62304"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall meet ISO 13485 quality documentation standards.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall map SNOMED-CT terms in patient diagnosis.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall store audit trails for every database change.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall encrypt patient data using AES-256.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall lock out users after 5 failed login attempts.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall allow rollback of records within 24 hours of modification.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall validate ICD-10 codes during diagnosis entry.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall meet ISO 13485 quality documentation standards.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "IEC 62304"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall encrypt patient data using AES-256.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall store audit trails for every database change.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall prevent duplicate patient IDs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall encrypt patient data using AES-256.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall allow rollback of records within 24 hours of modification.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall encrypt patient data using AES-256.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall maintain version history of medical records.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall map SNOMED-CT terms in patient diagnosis.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall encrypt patient data using AES-256.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall allow rollback of records within 24 hours of modification.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall validate ICD-10 codes during diagnosis entry.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall transmit data using TLS 1.3 encryption.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall encrypt patient data using AES-256.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall maintain version history of medical records.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall store consent forms according to HIPAA.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall store consent forms according to HIPAA.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall transmit data using TLS 1.3 encryption.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall prevent duplicate patient IDs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall encrypt patient data using AES-256.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall meet ISO 13485 quality documentation standards.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "IEC 62304"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall export lab results in FHIR format.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall generate FDA Part 11 compliant audit logs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall lock out users after 5 failed login attempts.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall map SNOMED-CT terms in patient diagnosis.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall log all access to electronic health records (EHR).",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall prevent duplicate patient IDs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall lock out users after 5 failed login attempts.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall transmit data using TLS 1.3 encryption.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall transmit data using TLS 1.3 encryption.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall provide API access with OAuth 2.0 security.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall map SNOMED-CT terms in patient diagnosis.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall export lab results in FHIR format.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall provide API access with OAuth 2.0 security.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall provide API access with OAuth 2.0 security.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall meet ISO 13485 quality documentation standards.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall store audit trails for every database change.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall meet ISO 13485 quality documentation standards.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall encrypt patient data using AES-256.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall store audit trails for every database change.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall provide API access with OAuth 2.0 security.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall generate FDA Part 11 compliant audit logs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall support HL7 data exchange with hospital systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall meet ISO 13485 quality documentation standards.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall ensure GDPR-compliant patient data deletion on request.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall follow IEC 62304 for software lifecycle traceability.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall maintain version history of medical records.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall encrypt patient data using AES-256.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall ensure GDPR-compliant patient data deletion on request.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "IEC 62304"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall follow IEC 62304 for software lifecycle traceability.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall map SNOMED-CT terms in patient diagnosis.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall maintain version history of medical records.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall prevent duplicate patient IDs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall meet ISO 13485 quality documentation standards.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall log all access to electronic health records (EHR).",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall map SNOMED-CT terms in patient diagnosis.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall validate ICD-10 codes during diagnosis entry.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall maintain version history of medical records.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall encrypt patient data using AES-256.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall prevent duplicate patient IDs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall follow IEC 62304 for software lifecycle traceability.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall transmit data using TLS 1.3 encryption.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall export lab results in FHIR format.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall map SNOMED-CT terms in patient diagnosis.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall follow IEC 62304 for software lifecycle traceability.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "IEC 62304"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall provide API access with OAuth 2.0 security.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall map SNOMED-CT terms in patient diagnosis.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall provide API access with OAuth 2.0 security.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall support HL7 data exchange with hospital systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall maintain version history of medical records.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall encrypt patient data using AES-256.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall follow IEC 62304 for software lifecycle traceability.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall prevent duplicate patient IDs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall provide API access with OAuth 2.0 security.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall maintain version history of medical records.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall support HL7 data exchange with hospital systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall transmit data using TLS 1.3 encryption.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall allow rollback of records within 24 hours of modification.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall export lab results in FHIR format.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall log all access to electronic health records (EHR).",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall follow IEC 62304 for software lifecycle traceability.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall log all access to electronic health records (EHR).",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall generate FDA Part 11 compliant audit logs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall validate ICD-10 codes during diagnosis entry.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall maintain version history of medical records.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall support HL7 data exchange with hospital systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall encrypt patient data using AES-256.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall ensure GDPR-compliant patient data deletion on request.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall store consent forms according to HIPAA.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "IEC 62304"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall maintain version history of medical records.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall store audit trails for every database change.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall maintain version history of medical records.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall generate FDA Part 11 compliant audit logs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall meet ISO 13485 quality documentation standards.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall support HL7 data exchange with hospital systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall log all access to electronic health records (EHR).",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall export lab results in FHIR format.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall support HL7 data exchange with hospital systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall provide API access with OAuth 2.0 security.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall store audit trails for every database change.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall export lab results in FHIR format.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall export lab results in FHIR format.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall encrypt patient data using AES-256.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall allow rollback of records within 24 hours of modification.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall integrate with external PACS imaging systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HL7"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall lock out users after 5 failed login attempts.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall store audit trails for every database change.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall log all access to electronic health records (EHR).",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall support HL7 data exchange with hospital systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall support HL7 data exchange with hospital systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall allow rollback of records within 24 hours of modification.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall meet ISO 13485 quality documentation standards.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall generate FDA Part 11 compliant audit logs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall provide API access with OAuth 2.0 security.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall meet ISO 13485 quality documentation standards.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall transmit data using TLS 1.3 encryption.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall generate FDA Part 11 compliant audit logs.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall export lab results in FHIR format.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall export lab results in FHIR format.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "GDPR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall support HL7 data exchange with hospital systems.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Exchange patient record with external system",
+        "Step 2: Validate message format"
+      ],
+      "Expected": "Message follows HL7/FHIR standard"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall lock out users after 5 failed login attempts.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall map SNOMED-CT terms in patient diagnosis.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FHIR"
+    ],
+    "Domain": "Interoperability"
+  },
+  {
+    "Requirement": "System shall allow rollback of records within 24 hours of modification.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 13485"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall lock out users after 5 failed login attempts.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall transmit data using TLS 1.3 encryption.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Enter patient record",
+        "Step 2: Inspect stored data"
+      ],
+      "Expected": "Data is encrypted with AES-256"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall meet ISO 13485 quality documentation standards.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "IEC 62304"
+    ],
+    "Domain": "Compliance"
+  },
+  {
+    "Requirement": "System shall enforce multi-factor authentication for all clinicians.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Attempt login with password only",
+        "Step 2: System requests OTP"
+      ],
+      "Expected": "Login only succeeds with MFA"
+    },
+    "Compliance": [
+      "HIPAA"
+    ],
+    "Domain": "Security"
+  },
+  {
+    "Requirement": "System shall validate ICD-10 codes during diagnosis entry.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "ISO 9001"
+    ],
+    "Domain": "Data Integrity"
+  },
+  {
+    "Requirement": "System shall meet ISO 13485 quality documentation standards.",
+    "Test Case": {
+      "Steps": [
+        "Step 1: Trigger requirement-related action",
+        "Step 2: Observe system response"
+      ],
+      "Expected": "System behaves as per requirement"
+    },
+    "Compliance": [
+      "FDA Part 11"
+    ],
+    "Domain": "Compliance"
+  }
+]
